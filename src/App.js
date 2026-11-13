@@ -5,6 +5,7 @@ import HumanVerificationMath from "./Verifications/HumanVerificationMath";
 import Layout from "./InitialComponents/Layout";
 import PrivateRoute from "./InitialComponents/PrivateRoute";
 import routes from "./config/routes";
+import LandingPage from "./InitialComponents/LandingPage";
 
 const HumanVerificationWrapper = ({ setIsVerified }) => {
   const navigate = useNavigate();
@@ -40,7 +41,7 @@ function App() {
           ) : (
             <>
               <Route path="/" element={<Navigate to="/home" replace />} />
-              <Route path="/login" element={<LoginPage />} />
+              <Route path="/login" element={<LandingPage />} />
 
               {/* Wrap private routes inside Layout + PrivateRoute */}
               <Route
