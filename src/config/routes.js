@@ -15,7 +15,7 @@ const SampleWebFlux = React.lazy(() => import("../Components/SampleWebFlux"));
 const routes = [
     {
         path: "/home",
-        // element: <Dashboard />,
+        element: <Dashboard />,
         private: true,
     },
     {
