@@ -2,33 +2,37 @@
    FULL-BLEED DESIGN SYSTEM — SATYANARAYANA PADHI
    Obsidian Navy + Layered Gradient Surfaces + Cobalt, Royal Purple & Mint Outlines
    ========================================================================== */
-
 :root {
-  --bg-obsidian: #060911;
-  --bg-navy: #0b1120;
-  --bg-surface: #11192e;
-  --bg-surface-hover: #17223e;
+  /* Dark Forest Backgrounds */
+  --bg-obsidian: #07120e;
+  --bg-navy: #0b1913;
+  --bg-surface: #10251a;
+  --bg-surface-hover: #173323;
 
-  --text-white: #f8fafc;
-  --text-slate: #94a3b8;
-  --text-dim: #64748b;
+  /* Typography */
+  --text-white: #faf8f0;
+  --text-slate: #b4c4b5;
+  --text-dim: #718477;
 
-  /* Brand & Restraint Accents */
-  --accent-cobalt: #2563eb;
-  --accent-blue: #3b82f6;
+  /* Luxury Gold Accents */
+  --accent-cobalt: #b88632;
+  --accent-blue: #d4a84f;
 
-  /* Subtle Royal Purple Outer Touch */
-  --accent-purple: #7c3aed;
-  --border-purple-rim: rgba(139, 92, 246, 0.34);
+  /* Deep Antique Gold */
+  --accent-purple: #98702c;
+  --border-purple-rim: rgba(212, 168, 79, 0.32);
 
-  /* Light Green / Mint Outlining & Micro-Textures */
-  --mint-primary: #34d399;
-  --mint-soft: #6ee7b7;
-  --mint-outline: rgba(52, 211, 153, 0.28);
-  --mint-outline-strong: rgba(52, 211, 153, 0.55);
-  --mint-glow: rgba(16, 185, 129, 0.14);
+  /* Champagne Gold */
+  --mint-primary: #d6ad55;
+  --mint-soft: #efd28a;
+  --mint-outline: rgba(214, 173, 85, 0.24);
+  --mint-outline-strong: rgba(239, 210, 138, 0.58);
+  --mint-glow: rgba(214, 173, 85, 0.13);
 
-  --border-dark: #1e293b;
+  /* Forest Borders */
+  --border-dark: #263d30;
+
+  /* Layout */
   --gutter: clamp(20px, 4vw, 64px);
 }
 
@@ -325,15 +329,11 @@ body {
   background:
     radial-gradient(
       circle at 15% 25%,
-      rgba(124, 58, 237, 0.16),
+      rgba(214, 173, 85, 0.13),
       transparent 45%
     ),
-    radial-gradient(
-      circle at 85% 75%,
-      rgba(16, 185, 129, 0.12),
-      transparent 48%
-    ),
-    linear-gradient(135deg, #060911 0%, #0b1224 50%, #080d1a 100%);
+    radial-gradient(circle at 85% 75%, rgba(34, 91, 57, 0.22), transparent 48%),
+    linear-gradient(135deg, #07120e 0%, #10251a 50%, #08140e 100%);
   background-size: 200% 200%;
   animation: liveWallpaperDrift 18s ease-in-out infinite;
 }

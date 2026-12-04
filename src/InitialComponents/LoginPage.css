@@ -1,77 +1,92 @@
-/* ════════════════════════════════════════════════════════════
-   LoginPage.css  —  Knowledge Hub · Premium Redesign
-   Font: "Syne" (display) + "DM Sans" (body) via Google Fonts
-   Add to index.html:
-   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
-   ════════════════════════════════════════════════════════════ */
-
+/* ── CSS custom properties ───────────────────────────────── */
 /* ── CSS custom properties ───────────────────────────────── */
 .lp-root {
-  /* dark palette (default) */
-  --bg-base: #080c14;
-  --bg-card: rgba(12, 18, 32, 0.72);
-  --border: rgba(96, 165, 250, 0.18);
-  --border-focus: rgba(96, 165, 250, 0.6);
-  --text-primary: #e8f0ff;
-  --text-secondary: rgba(180, 200, 255, 0.55);
-  --text-muted: rgba(130, 160, 220, 0.4);
-  --accent: #60a5fa;
-  --accent-2: #a78bfa;
-  --input-bg: rgba(255, 255, 255, 0.04);
-  --input-bg-focus: rgba(96, 165, 250, 0.07);
-  --error: #f87171;
+  /* Deep Forest Background */
+  --bg-base: #07120d;
+  --bg-card: rgba(15, 35, 24, 0.82);
+
+  /* Gold Borders */
+  --border: rgba(214, 173, 85, 0.22);
+  --border-focus: rgba(239, 210, 138, 0.72);
+
+  /* Typography */
+  --text-primary: #faf8f0;
+  --text-secondary: rgba(220, 220, 195, 0.68);
+  --text-muted: rgba(190, 190, 160, 0.42);
+
+  /* Luxury Gold */
+  --accent: #d6ad55;
+  --accent-2: #f0d995;
+
+  /* Inputs */
+  --input-bg: rgba(4, 17, 10, 0.55);
+  --input-bg-focus: rgba(214, 173, 85, 0.07);
+
+  /* Validation */
+  --error: #fb7185;
+
+  /* Premium Glass Shadow */
   --card-shadow:
-    0 32px 80px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(96, 165, 250, 0.08);
+    0 32px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(214, 173, 85, 0.09),
+    0 0 45px rgba(34, 91, 57, 0.12);
+
+  /* Ambient Forest & Gold Orbs */
   --orb-1: radial-gradient(
     ellipse,
-    rgba(96, 165, 250, 0.25) 0%,
+    rgba(214, 173, 85, 0.19) 0%,
     transparent 70%
   );
-  --orb-2: radial-gradient(
-    ellipse,
-    rgba(167, 139, 250, 0.2) 0%,
-    transparent 70%
-  );
+
+  --orb-2: radial-gradient(ellipse, rgba(34, 91, 57, 0.32) 0%, transparent 70%);
+
   --orb-3: radial-gradient(
     ellipse,
-    rgba(34, 211, 238, 0.15) 0%,
+    rgba(181, 137, 54, 0.13) 0%,
     transparent 70%
   );
+
   --font-display: "Syne", sans-serif;
   --font-body: "DM Sans", sans-serif;
+
   --radius: 20px;
   --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* light palette */
+/* ── Light palette ───────────────────────────────────────── */
 .lp-root.lp-light {
-  --bg-base: #f0f4ff;
-  --bg-card: rgba(255, 255, 255, 0.82);
-  --border: rgba(96, 165, 250, 0.25);
-  --border-focus: rgba(96, 165, 250, 0.7);
-  --text-primary: #0f1a35;
-  --text-secondary: rgba(30, 60, 120, 0.6);
-  --text-muted: rgba(30, 60, 120, 0.3);
-  --accent: #2563eb;
-  --accent-2: #7c3aed;
-  --input-bg: rgba(0, 0, 0, 0.03);
-  --input-bg-focus: rgba(37, 99, 235, 0.06);
+  --bg-base: #f5f2e9;
+  --bg-card: rgba(255, 253, 246, 0.92);
+
+  --border: rgba(139, 105, 43, 0.22);
+  --border-focus: rgba(139, 105, 43, 0.65);
+
+  --text-primary: #17271c;
+  --text-secondary: rgba(35, 65, 43, 0.72);
+  --text-muted: rgba(35, 65, 43, 0.43);
+
+  --accent: #98702c;
+  --accent-2: #c69b45;
+
+  --input-bg: rgba(35, 65, 43, 0.035);
+  --input-bg-focus: rgba(198, 155, 69, 0.09);
+
   --error: #dc2626;
+
   --card-shadow:
-    0 32px 80px rgba(37, 99, 235, 0.12), 0 0 0 1px rgba(96, 165, 250, 0.15);
+    0 32px 80px rgba(48, 60, 36, 0.12), 0 0 0 1px rgba(139, 105, 43, 0.12);
+
   --orb-1: radial-gradient(
     ellipse,
-    rgba(96, 165, 250, 0.18) 0%,
+    rgba(214, 173, 85, 0.19) 0%,
     transparent 70%
   );
-  --orb-2: radial-gradient(
-    ellipse,
-    rgba(124, 58, 237, 0.14) 0%,
-    transparent 70%
-  );
+
+  --orb-2: radial-gradient(ellipse, rgba(34, 91, 57, 0.13) 0%, transparent 70%);
+
   --orb-3: radial-gradient(
     ellipse,
-    rgba(6, 182, 212, 0.12) 0%,
+    rgba(198, 155, 69, 0.12) 0%,
     transparent 70%
   );
 }
@@ -167,10 +182,12 @@
     border-color var(--transition),
     box-shadow var(--transition);
 }
+
 .lp-theme-toggle:hover {
   border-color: var(--border-focus);
-  box-shadow: 0 0 12px rgba(96, 165, 250, 0.25);
+  box-shadow: 0 0 16px var(--mint-glow, rgba(214, 173, 85, 0.18));
 }
+
 .lp-theme-toggle-track {
   display: flex;
   width: 52px;
@@ -240,22 +257,26 @@
   text-align: center;
   margin-bottom: 32px;
 }
+
 .lp-logo-ring {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 16px;
   background: linear-gradient(
     135deg,
-    rgba(96, 165, 250, 0.15),
-    rgba(167, 139, 250, 0.15)
+    rgba(214, 173, 85, 0.19),
+    rgba(34, 91, 57, 0.3)
   );
-  border: 1px solid rgba(96, 165, 250, 0.25);
-  margin-bottom: 16px;
-  animation: logoPulse 3s ease-in-out infinite;
+  border: 1px solid rgba(214, 173, 85, 0.38);
 }
+
+@keyframes logoPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(214, 173, 85, 0);
+  }
+  50% {
+    box-shadow: 0 0 24px 5px rgba(214, 173, 85, 0.2);
+  }
+}
+
 @keyframes logoPulse {
   0%,
   100% {
@@ -345,7 +366,7 @@
 .lp-field-input:focus {
   background: var(--input-bg-focus);
   border-color: var(--border-focus);
-  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.12);
+  box-shadow: 0 0 0 3px rgba(214, 173, 85, 0.13);
 }
 .lp-field-input:focus ~ .lp-field-icon,
 .lp-field-input:not(:placeholder-shown) ~ .lp-field-icon {
@@ -500,121 +521,76 @@
   color: #94a3b8;
   padding: 0 5px;
 }
-
-/* Google Login Button */
+/* ── Google Login Button ─────────────────────────────────── */
 .lp-root .lp-google-btn {
   width: 100% !important;
-  height: 50px !important;
-  min-height: 50px !important;
-  padding: 0 18px !important;
-  margin: 18px 0 0 !important;
+  min-height: 48px !important;
 
   display: flex !important;
-  flex-direction: row !important;
   align-items: center !important;
   justify-content: center !important;
   gap: 12px !important;
 
-  box-sizing: border-box !important;
+  padding: 12px 18px !important;
 
-  background: rgba(30, 41, 59, 0.65) !important;
-  border: 1px solid rgba(148, 163, 184, 0.3) !important;
+  background: rgba(15, 35, 24, 0.82) !important;
+  border: 1px solid rgba(214, 173, 85, 0.3) !important;
   border-radius: 12px !important;
 
-  color: #e2e8f0 !important;
-  font-family: inherit !important;
+  color: #faf8f0 !important;
+  font-family: var(--font-body) !important;
   font-size: 14px !important;
   font-weight: 600 !important;
-  line-height: 1 !important;
+
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18) !important;
 
   cursor: pointer !important;
 
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-
-  transition: all 0.3s ease !important;
+  transition:
+    background var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition),
+    transform var(--transition) !important;
 }
 
-/* Google SVG */
+.lp-root .lp-google-btn span {
+  color: #faf8f0 !important;
+  font-family: var(--font-body) !important;
+}
+
+.lp-root .lp-google-btn:hover {
+  background: rgba(23, 51, 35, 0.95) !important;
+  border-color: rgba(239, 210, 138, 0.75) !important;
+  box-shadow: 0 5px 22px rgba(214, 173, 85, 0.16) !important;
+  transform: translateY(-1px);
+}
+
+.lp-root .lp-google-btn:active {
+  transform: translateY(0);
+}
+
+.lp-root .lp-google-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.lp-root .lp-google-btn:disabled {
+  opacity: 0.6 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+
+/* Google icon */
 .lp-root .lp-google-btn .lp-google-icon {
   display: block !important;
-
   width: 19px !important;
   height: 19px !important;
   min-width: 19px !important;
   min-height: 19px !important;
   max-width: 19px !important;
   max-height: 19px !important;
-
   flex: 0 0 19px !important;
-  overflow: visible !important;
-}
-
-/* Google Button Text */
-.lp-root .lp-google-btn span {
-  display: inline-block !important;
-  color: #e2e8f0 !important;
-  font-size: 14px !important;
-  font-weight: 600 !important;
-  line-height: 1 !important;
-  white-space: nowrap !important;
-}
-
-/* Hover */
-.lp-root .lp-google-btn:hover {
-  background: rgba(51, 65, 85, 0.85) !important;
-  border-color: rgba(96, 165, 250, 0.7) !important;
-  color: #ffffff !important;
-
-  transform: translateY(-2px);
-
-  box-shadow:
-    0 5px 20px rgba(59, 130, 246, 0.15),
-    0 0 15px rgba(167, 139, 250, 0.1);
-}
-
-/* Active */
-.lp-root .lp-google-btn:active {
-  transform: translateY(0);
-}
-
-/* Focus */
-.lp-root .lp-google-btn:focus-visible {
-  outline: 2px solid #60a5fa;
-  outline-offset: 3px;
-}
-
-/* Divider */
-.lp-root .lp-divider {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  width: 100%;
-  margin: 24px 0 2px;
-}
-
-.lp-root .lp-divider::before,
-.lp-root .lp-divider::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(148, 163, 184, 0.35),
-    rgba(96, 165, 250, 0.45),
-    rgba(148, 163, 184, 0.35),
-    transparent
-  );
-}
-
-.lp-root .lp-divider span {
-  color: #94a3b8;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  text-transform: lowercase;
+  object-fit: contain !important;
 }
 
 /* ── Forgot password ─────────────────────────────────────── */
@@ -697,41 +673,26 @@
   height: 16px;
 }
 .lp-captcha-refresh:hover {
-  background: rgba(96, 165, 250, 0.1);
+  background: rgba(214, 173, 85, 0.1);
   border-color: var(--border-focus);
   transform: rotate(90deg);
 }
 
 /* ── Submit button ───────────────────────────────────────── */
 .lp-submit {
-  position: relative;
-  width: 100%;
-  padding: 14px 24px;
-  margin-top: 8px;
-  border: none;
-  border-radius: 12px;
-  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
-  color: #fff;
-  font-family: var(--font-body);
-  font-size: 15px;
-  font-weight: 500;
-  cursor: pointer;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  letter-spacing: 0.02em;
-  transition:
-    transform var(--transition),
-    box-shadow var(--transition),
-    filter var(--transition);
-  box-shadow: 0 4px 24px rgba(96, 165, 250, 0.3);
+  background: linear-gradient(135deg, #98702c 0%, #d6ad55 52%, #efd28a 100%);
+
+  color: #10170f;
+
+  box-shadow:
+    0 4px 24px rgba(214, 173, 85, 0.22),
+    0 0 18px rgba(214, 173, 85, 0.09);
 }
+
 .lp-submit:hover:not(:disabled) {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 32px rgba(96, 165, 250, 0.45);
-  filter: brightness(1.05);
+  box-shadow:
+    0 8px 32px rgba(214, 173, 85, 0.35),
+    0 0 24px rgba(214, 173, 85, 0.16);
 }
 .lp-submit:active:not(:disabled) {
   transform: translateY(0);
