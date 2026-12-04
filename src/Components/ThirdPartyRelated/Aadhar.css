@@ -1,142 +1,299 @@
+/* Main Container */
 .aadhar-container {
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  padding: 80px;
-  background: #f5f5f5;
+  min-height: 75vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f5f8f5 0%, #e7eee8 100%);
+  box-sizing: border-box;
 }
 
+/* Aadhaar Form Card */
 .aadhar-card {
-  width: 600px;
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.15);
-  padding: 50px;
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  border: 1px solid #e2e9e4;
+  border-radius: 14px;
+  box-shadow: 0 8px 26px rgba(25, 59, 48, 0.09);
+  padding: 32px;
   position: relative;
+  box-sizing: border-box;
 }
 
+/* Header */
 .aadhar-header-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 15px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e8eee9;
 }
 
+.aadhar-header-top h2,
+.aadhar-header-top h3 {
+  color: #193b30;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Reset Button */
 .reset-btn {
-  background: rgb(228, 71, 71);
-  color: white;
-  padding: 6px 14px;
-  border-radius: 5px;
-  border: none;
+  background: #a94442;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 7px;
+  border: 1px solid #a94442;
   cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
 }
 
 .reset-btn:hover {
-  background: rgb(163, 23, 23);
+  background: #853532;
+  border-color: #853532;
+  box-shadow: 0 3px 8px rgba(169, 68, 66, 0.2);
 }
 
+/* Form */
 .aadhar-form {
-  margin-top: 20px;
+  margin-top: 24px;
 }
 
 .form-group {
   display: flex;
   align-items: center;
-  margin-bottom: 15px;
+  margin-bottom: 18px;
+  gap: 12px;
 }
 
 .form-group label {
   flex: 1;
-  font-weight: bold;
-  margin-right: 10px;
+  color: #285541;
+  font-size: 13px;
+  font-weight: 700;
+  margin-right: 5px;
 }
 
 .form-group input {
   flex: 2;
-  padding: 8px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  margin-right: 10px;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #d5e0d8;
+  border-radius: 7px;
+  margin-right: 0;
+  background: #fbfdfb;
+  color: #34483d;
+  font-size: 13px;
+  outline: none;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
 }
 
+.form-group input:focus {
+  border-color: #527d68;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(82, 125, 104, 0.12);
+}
+
+.form-group input::placeholder {
+  color: #9aa99e;
+}
+
+/* Common Buttons */
 .btn {
-  padding: 8px 12px;
+  padding: 9px 16px;
   border: none;
   cursor: pointer;
-  border-radius: 6px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
 }
 
 .btn.primary {
-  background: #288be7;
-  color: white;
+  background: linear-gradient(135deg, #193b30, #285541);
+  color: #ffffff;
+}
+
+.btn.primary:hover {
+  background: #35694f;
+  box-shadow: 0 4px 10px rgba(25, 59, 48, 0.2);
+  transform: translateY(-1px);
 }
 
 .btn.secondary {
-  background: #ff9800;
-  color: white;
+  background: #d5bc87;
+  color: #193b30;
 }
 
-/* Aadhaar Card Display */
+.btn.secondary:hover {
+  background: #c6a96d;
+  box-shadow: 0 4px 10px rgba(198, 169, 109, 0.2);
+  transform: translateY(-1px);
+}
+
+.btn:focus-visible,
+.reset-btn:focus-visible {
+  outline: 3px solid rgba(213, 188, 135, 0.55);
+  outline-offset: 3px;
+}
+
+/* Aadhaar Card Preview */
 .aadhaar-display {
-  margin-top: 20px;
-  border: 2px solid #2b2b2b;
+  margin-top: 26px;
+  border: 1px solid #d8dfd9;
   border-radius: 10px;
-  background: white;
+  background: #ffffff;
   overflow: hidden;
-  font-family: "Arial", sans-serif;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 14px rgba(25, 59, 48, 0.08);
 }
 
+/* Preserve Official Tricolour Styling */
 .aadhaar-header {
   background: linear-gradient(to right, #fd9e3f, #ffffff, #2ec020);
   text-align: center;
-  padding: 10px;
+  padding: 12px;
 }
 
 .aadhaar-logo {
   width: 60px;
+  max-width: 100%;
   margin-bottom: 5px;
+  object-fit: contain;
 }
 
+/* Preview Body */
 .aadhaar-body {
   display: flex;
-  padding: 15px;
+  padding: 18px;
+  gap: 18px;
+  align-items: center;
 }
 
 .aadhaar-left {
   flex: 1;
+  min-width: 0;
   text-align: center;
 }
 
 .aadhaar-photo {
   width: 110px;
   height: 130px;
+  max-width: 100%;
   object-fit: cover;
-  border: 1px solid #a2a1a1;
-  border-radius: 4px;
+  border: 1px solid #cbd5cc;
+  border-radius: 5px;
 }
 
 .aadhaar-right {
   flex: 3;
-  padding-left: 20px;
+  min-width: 0;
+  padding-left: 5px;
+  color: #34483d;
   font-size: 14px;
+  overflow-wrap: anywhere;
 }
 
 .aadhaar-right p {
-  margin: 5px 0;
+  margin: 7px 0;
 }
 
+/* Preview Footer */
 .aadhaar-footer {
   text-align: center;
-  padding: 15px;
-  border-top: 2px solid #000;
+  padding: 16px;
+  border-top: 2px solid #193b30;
+  background: #fbfcfb;
 }
 
 .aadhaar-footer h2 {
   font-size: 22px;
   font-weight: 700;
   letter-spacing: 3px;
+  color: #193b30;
+  margin: 0 0 8px;
 }
 
 .aadhaar-footer p {
-  font-size: 14px;
-  color: #333;
+  font-size: 13px;
+  color: #52645a;
+  margin: 5px 0;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .aadhar-container {
+    padding: 24px 14px;
+  }
+
+  .aadhar-card {
+    padding: 24px 20px;
+  }
+
+  .form-group {
+    gap: 8px;
+  }
+
+  .form-group label {
+    font-size: 12px;
+  }
+
+  .aadhaar-body {
+    padding: 14px;
+    gap: 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .aadhar-container {
+    padding: 16px 10px;
+  }
+
+  .aadhar-card {
+    padding: 18px 14px;
+    border-radius: 10px;
+  }
+
+  .aadhar-header-top {
+    flex-wrap: wrap;
+  }
+
+  .form-group {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 7px;
+    margin-bottom: 15px;
+  }
+
+  .form-group label {
+    flex: none;
+  }
+
+  .form-group input {
+    width: 100%;
+    flex: none;
+  }
+
+  .aadhaar-body {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aadhaar-right {
+    width: 100%;
+    flex: none;
+    padding: 0;
+    text-align: left;
+  }
+
+  .aadhaar-footer h2 {
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
 }

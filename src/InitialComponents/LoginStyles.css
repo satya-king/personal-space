@@ -3,137 +3,240 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: Arial, sans-serif;
+  font-family: "Inter", "Arial", sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
 }
 
 body {
   margin: 0;
-  font-family: "Arial", sans-serif;
+  color: #34483d;
+  background: #f5f8f5;
+  font-family: "Inter", "Arial", sans-serif;
 }
 
-/* Container for Login Page */
+/* Login Page Container */
 .container {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  height: 100vh;
-  background-color: #f4f4f4;
-  border: 2px solid black;
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
+  padding: 24px;
+  background: linear-gradient(135deg, #f5f8f5 0%, #e4ede6 100%);
 }
 
 /* Sidebar and Main Content Layout */
 .sidebar-container {
   display: flex;
-  height: 100vh;
-  background-color: #f4f4f4;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: #f5f8f5;
 }
 
-/* Main Content Styling */
+/* Main Content */
 .mainContent {
   display: flex;
   flex-direction: column;
-  /* Stack elements vertically */
   justify-content: center;
   align-items: center;
   position: relative;
-  /* To position the logout button */
-  padding: 20px;
-  border: 2px solid red;
+  padding: 24px;
   width: 100%;
-  height: 100%;
-  /* Ensure the content fills the container */
+  min-width: 0;
+  min-height: 100%;
+  background: #f5f8f5;
 }
 
 .mainContent img {
   width: 100%;
-  /* Make the image take up the full width */
   height: auto;
-  /* Maintain the aspect ratio */
   max-width: 500px;
-  /* Set a max width to prevent it from getting too large */
   object-fit: contain;
-  /* Ensure the image fits properly */
 }
 
+/* Logout Button */
 .logout-button {
   position: absolute;
-  /* Position the button relative to the parent container */
   top: 20px;
-  /* Set the top distance from the container's top */
   right: 20px;
-  /* Set the right distance from the container's right side */
-  padding: 10px 20px;
-  font-size: 16px;
-  background-color: #f44336;
-  /* Red background for logout button */
-  color: white;
-  border: none;
+  width: auto;
+  min-width: 100px;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  background: #a94442;
+  color: #ffffff;
+  border: 1px solid #a94442;
   cursor: pointer;
-  border-radius: 5px;
+  border-radius: 7px;
+  transition: all 0.2s ease;
 }
 
 .logout-button:hover {
-  background-color: #d32f2f;
-  /* Darker red on hover */
+  background: #853532;
+  border-color: #853532;
+  box-shadow: 0 4px 10px rgba(169, 68, 66, 0.2);
 }
 
 /* Login Card */
 .card {
-  background: white;
-  padding: 30px;
-  border-radius: 10px;
-  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
-  width: 350px;
+  width: 100%;
+  max-width: 390px;
+  padding: 34px 30px;
+  background: #ffffff;
+  border: 1px solid #e2e9e4;
+  border-radius: 14px;
   text-align: center;
-  border: 2px solid black;
+  box-shadow: 0 10px 30px rgba(25, 59, 48, 0.1);
+  transition: box-shadow 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 14px 36px rgba(25, 59, 48, 0.14);
+}
+
+/* Login Card Heading */
+.card h1,
+.card h2,
+.card h3 {
+  color: #193b30;
+  font-weight: 700;
+  margin-bottom: 20px;
 }
 
 /* Input Fields */
 .inputField {
+  display: block;
   width: 100%;
-  padding: 10px;
-  margin: 10px 0;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  font-size: 16px;
+  padding: 12px 14px;
+  margin: 12px 0;
+  background: #fbfdfb;
+  color: #34483d;
+  border: 1px solid #d5e0d8;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
 }
 
-/* Button Styling */
+.inputField::placeholder {
+  color: #9aa99e;
+}
+
+.inputField:focus {
+  background: #ffffff;
+  border-color: #527d68;
+  box-shadow: 0 0 0 3px rgba(82, 125, 104, 0.12);
+}
+
+/* Primary Button */
 .button {
+  display: inline-block;
   width: 50%;
-  padding: 10px;
-  background-color: #007bff;
-  color: white;
-  border: none;
-  border-radius: 5px;
+  min-width: 120px;
+  padding: 11px 18px;
+  margin-top: 14px;
+  background: linear-gradient(135deg, #193b30, #285541);
+  color: #ffffff;
+  border: 1px solid #193b30;
+  border-radius: 7px;
   cursor: pointer;
-  font-size: 16px;
-  margin-top: 10px;
-}
-
-.logout-button {
-  width: 10%;
-  padding: 10px;
-  background-color: #007bff;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  font-size: 16px;
-  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
 }
 
 .button:hover {
-  background-color: #0056b3;
+  background: linear-gradient(135deg, #285541, #35694f);
+  box-shadow: 0 4px 12px rgba(25, 59, 48, 0.2);
+  transform: translateY(-1px);
 }
 
-.logout-button:hover {
-  background-color: #0056b3;
+.button:active {
+  transform: translateY(0);
+}
+
+/* Keyboard Focus */
+.button:focus-visible,
+.logout-button:focus-visible {
+  outline: 3px solid rgba(213, 188, 135, 0.55);
+  outline-offset: 3px;
 }
 
 /* Error Message */
 .error {
-  color: red;
-  margin-top: 10px;
+  color: #a94442;
+  background: #fbeceb;
+  border: 1px solid #edc7c3;
+  border-radius: 6px;
+  padding: 9px 12px;
+  margin-top: 12px;
+  font-size: 13px;
+  text-align: left;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .mainContent {
+    padding: 18px;
+  }
+
+  .card {
+    max-width: 370px;
+    padding: 28px 24px;
+  }
+
+  .logout-button {
+    top: 14px;
+    right: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .container {
+    padding: 16px;
+  }
+
+  .card {
+    max-width: 100%;
+    padding: 26px 20px;
+    border-radius: 11px;
+  }
+
+  .button {
+    width: 100%;
+  }
+
+  .mainContent {
+    padding: 14px;
+  }
+
+  .logout-button {
+    position: relative;
+    top: auto;
+    right: auto;
+    align-self: flex-end;
+    margin-bottom: 20px;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
