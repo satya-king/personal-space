@@ -494,7 +494,7 @@
   align-items: center;
   gap: 14px;
   width: 100%;
-  margin: 24px 0 2px;
+  margin: 24px 0 24px;
   color: #94a3b8;
 }
 
@@ -680,6 +680,21 @@
 
 /* ── Submit button ───────────────────────────────────────── */
 .lp-submit {
+  width: 100%;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 12px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+
   background: linear-gradient(135deg, #98702c 0%, #d6ad55 52%, #efd28a 100%);
 
   color: #10170f;
@@ -701,26 +716,6 @@
 .lp-submit:disabled {
   cursor: not-allowed;
   opacity: 0.8;
-}
-
-/* shine sweep */
-.lp-submit-shine {
-  position: absolute;
-  top: 0;
-  left: -75%;
-  width: 50%;
-  height: 100%;
-  background: linear-gradient(
-    120deg,
-    transparent 30%,
-    rgba(255, 255, 255, 0.25) 50%,
-    transparent 70%
-  );
-  transition: left 0.6s ease;
-  pointer-events: none;
-}
-.lp-submit:hover .lp-submit-shine {
-  left: 125%;
 }
 
 .lp-submit-arrow {
@@ -797,5 +792,168 @@
   .lp-captcha-text {
     font-size: 20px;
     letter-spacing: 6px;
+  }
+}
+
+/* ── End of file ─────────────────────────────────────────── */
+
+/* ── Forgot Password Header ─────────────────────────────── */
+.lp-forgot-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.lp-forgot-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+
+  color: var(--accent);
+
+  background: linear-gradient(
+    135deg,
+    rgba(214, 173, 85, 0.16),
+    rgba(34, 91, 57, 0.2)
+  );
+
+  border: 1px solid var(--border);
+  box-shadow: 0 0 28px rgba(214, 173, 85, 0.09);
+}
+
+.lp-forgot-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.lp-forgot-header .lp-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.lp-forgot-header .lp-subtitle {
+  line-height: 1.6;
+  font-size: 12.5px;
+}
+
+/* ── Contact Method ─────────────────────────────────────── */
+.lp-forgot-method {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lp-forgot-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 0.04em;
+}
+
+.lp-forgot-select {
+  height: 48px;
+  padding: 0 14px;
+  cursor: pointer;
+}
+
+.lp-forgot-select option {
+  background: #10251a;
+  color: #faf8f0;
+}
+
+/* ── Forgot Password Input ──────────────────────────────── */
+.lp-forgot-wrapper .lp-field-input {
+  min-height: 48px;
+}
+
+.lp-forgot-wrapper .lp-field-input:focus {
+  border-color: var(--border-focus);
+}
+
+/* ── Feedback Messages ──────────────────────────────────── */
+.lp-forgot-message {
+  font-size: 12px;
+  line-height: 1.6;
+  padding: 10px 12px;
+  border-radius: 9px;
+}
+
+.lp-forgot-error {
+  color: var(--error);
+  background: rgba(251, 113, 133, 0.08);
+  border: 1px solid rgba(251, 113, 133, 0.2);
+}
+
+.lp-forgot-success {
+  color: #70c99a;
+  background: rgba(34, 197, 94, 0.08);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+/* ── Reset Password Button ──────────────────────────────── */
+.lp-forgot-submit {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 12px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ── Back to Login ──────────────────────────────────────── */
+.lp-forgot-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 0 0;
+
+  background: none;
+  border: none;
+
+  color: var(--accent);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: color var(--transition);
+}
+
+.lp-forgot-back svg {
+  width: 16px;
+  height: 16px;
+  transition: transform var(--transition);
+}
+
+.lp-forgot-back:hover {
+  color: var(--accent-2);
+}
+
+.lp-forgot-back:hover svg {
+  transform: translateX(-3px);
+}
+
+/* ── Responsive ────────────────────────────────────────── */
+@media (max-width: 480px) {
+  .lp-forgot-header .lp-title {
+    font-size: 22px;
+  }
+
+  .lp-forgot-icon {
+    width: 56px;
+    height: 56px;
   }
 }

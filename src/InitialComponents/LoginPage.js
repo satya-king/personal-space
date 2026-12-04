@@ -215,25 +215,6 @@ const LoginPage = () => {
 
                 {/* Logo / branding */}
                 <div className="lp-brand">
-                    <div className="lp-logo-ring">
-                        <svg viewBox="0 0 40 40" fill="none" className="lp-logo-svg">
-                            <circle cx="20" cy="20" r="18" stroke="url(#g1)" strokeWidth="2" />
-                            <path
-                                d="M13 20 L20 13 L27 20 L20 27 Z"
-                                fill="url(#g2)"
-                            />
-                            <defs>
-                                <linearGradient id="g1" x1="0" y1="0" x2="40" y2="40">
-                                    <stop offset="0%" stopColor="#60a5fa" />
-                                    <stop offset="100%" stopColor="#a78bfa" />
-                                </linearGradient>
-                                <linearGradient id="g2" x1="0" y1="0" x2="40" y2="40">
-                                    <stop offset="0%" stopColor="#60a5fa" />
-                                    <stop offset="100%" stopColor="#a78bfa" />
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                    </div>
                     <h1 className="lp-title">Knowledge Hub</h1>
                     <p className="lp-subtitle">Your personal tech universe</p>
                 </div>
@@ -380,12 +361,8 @@ const LoginPage = () => {
                             ) : (
                                 <>
                                     <span>Sign In</span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="lp-submit-arrow">
-                                        <path d="M5 12h14M12 5l7 7-7 7" />
-                                    </svg>
                                 </>
                             )}
-                            <span className="lp-submit-shine" />
                         </button>
                     </div>
                 )}
