@@ -468,6 +468,155 @@
   }
 }
 
+.lp-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  margin: 24px 0 2px;
+  color: #94a3b8;
+}
+
+.lp-divider::before,
+.lp-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(148, 163, 184, 0.35),
+    rgba(96, 165, 250, 0.45),
+    rgba(148, 163, 184, 0.35),
+    transparent
+  );
+}
+
+.lp-divider span {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: lowercase;
+  letter-spacing: 1.5px;
+  color: #94a3b8;
+  padding: 0 5px;
+}
+
+/* Google Login Button */
+.lp-root .lp-google-btn {
+  width: 100% !important;
+  height: 50px !important;
+  min-height: 50px !important;
+  padding: 0 18px !important;
+  margin: 18px 0 0 !important;
+
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+
+  box-sizing: border-box !important;
+
+  background: rgba(30, 41, 59, 0.65) !important;
+  border: 1px solid rgba(148, 163, 184, 0.3) !important;
+  border-radius: 12px !important;
+
+  color: #e2e8f0 !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+
+  cursor: pointer !important;
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  transition: all 0.3s ease !important;
+}
+
+/* Google SVG */
+.lp-root .lp-google-btn .lp-google-icon {
+  display: block !important;
+
+  width: 19px !important;
+  height: 19px !important;
+  min-width: 19px !important;
+  min-height: 19px !important;
+  max-width: 19px !important;
+  max-height: 19px !important;
+
+  flex: 0 0 19px !important;
+  overflow: visible !important;
+}
+
+/* Google Button Text */
+.lp-root .lp-google-btn span {
+  display: inline-block !important;
+  color: #e2e8f0 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+}
+
+/* Hover */
+.lp-root .lp-google-btn:hover {
+  background: rgba(51, 65, 85, 0.85) !important;
+  border-color: rgba(96, 165, 250, 0.7) !important;
+  color: #ffffff !important;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 5px 20px rgba(59, 130, 246, 0.15),
+    0 0 15px rgba(167, 139, 250, 0.1);
+}
+
+/* Active */
+.lp-root .lp-google-btn:active {
+  transform: translateY(0);
+}
+
+/* Focus */
+.lp-root .lp-google-btn:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+/* Divider */
+.lp-root .lp-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  margin: 24px 0 2px;
+}
+
+.lp-root .lp-divider::before,
+.lp-root .lp-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(148, 163, 184, 0.35),
+    rgba(96, 165, 250, 0.45),
+    rgba(148, 163, 184, 0.35),
+    transparent
+  );
+}
+
+.lp-root .lp-divider span {
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: lowercase;
+}
+
 /* ── Forgot password ─────────────────────────────────────── */
 .lp-forgot-btn {
   background: none;

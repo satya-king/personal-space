@@ -207,7 +207,7 @@ export default function LandingPage() {
                     </nav>
 
                     <div className="nav-cta-cluster">
-                        <a href="/admin/login" className="btn-portal-access">
+                        <a href="/login" className="btn-portal-access">
                             <Lock size={15} />
                             <span>Admin Login</span>
                         </a>

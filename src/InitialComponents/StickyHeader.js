@@ -212,6 +212,7 @@ const StickerHeader = () => {
         }).then((result) => {
             if (result.isConfirmed) {
                 localStorage.clear();
+                localStorage.setItem("isVerified", "true");
                 Swal.fire("Success", "Logged out successfully", "success");
                 navigate("/login");
             }

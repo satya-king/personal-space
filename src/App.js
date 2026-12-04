@@ -6,6 +6,7 @@ import Layout from "./InitialComponents/Layout";
 import PrivateRoute from "./InitialComponents/PrivateRoute";
 import routes from "./config/routes";
 import LandingPage from "./InitialComponents/LandingPage";
+import OAuthCallback from "./config/OAuthCallback";
 
 const HumanVerificationWrapper = ({ setIsVerified }) => {
   const navigate = useNavigate();
@@ -17,7 +18,7 @@ const HumanVerificationWrapper = ({ setIsVerified }) => {
     if (localStorage.getItem("isAuthenticated")) {
       navigate("/home");
     } else {
-      navigate("/login");
+      navigate("/landing");
     }
   };
 
@@ -41,7 +42,9 @@ function App() {
           ) : (
             <>
               <Route path="/" element={<Navigate to="/home" replace />} />
-              <Route path="/login" element={<LandingPage />} />
+              <Route path="/landing" element={<LandingPage />} />
+              <Route path="/login" element={<LoginPage />} />
+              <Route path="/oauth-callback" element={<OAuthCallback />} />
 
               {/* Wrap private routes inside Layout + PrivateRoute */}
               <Route

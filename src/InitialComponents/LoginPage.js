@@ -4,6 +4,7 @@ import axiosInstance from "../utils/axiosInstance";
 import { showNotification } from "../utils/CommonFunctions";
 import ForgotPasswordForm from "./ForgotPasswordForm";
 import "./LoginPage.css";
+import { API_URL, LOGIN_URL } from "../APIURLs/Urls";
 
 // ── helpers ──────────────────────────────────────────────────────────────────
 const generateCaptcha = () => {
@@ -29,6 +30,7 @@ const getPasswordStrength = (pwd) => {
     ];
     return { score, ...map[score] };
 };
+
 
 // ── Particle canvas ───────────────────────────────────────────────────────────
 const ParticleCanvas = () => {
@@ -387,6 +389,26 @@ const LoginPage = () => {
                         </button>
                     </div>
                 )}
+
+                <div className="lp-divider">
+                    <span>or</span>
+                </div>
+
+                <button
+                    type="button"
+                    className="lp-google-btn"
+                    onClick={() => {
+                        window.location.href = `${API_URL}/oauth2/authorization/google`;
+                    }}
+                >
+                    <svg viewBox="0 0 48 48" className="lp-google-icon">
+                        <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 3.05 13.22l7.98 6.19C12.93 13.72 18.01 9.5 24 9.5z" transform="translate(0 3)" />
+                        <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.73 7.18l7.26 5.64c4.24-3.91 7.51-9.66 7.51-17.29z" />
+                        <path fill="#FBBC05" d="M10.03 28.59A14.4 14.4 0 0 1 9.25 24c0-1.59.27-3.12.78-4.59l-7.98-6.19A23.9 23.9 0 0 0 0 24c0 3.88.93 7.56 2.57 10.78l7.46-6.19z" />
+                        <path fill="#34A853" d="M24 48c6.47 0 11.9-2.13 15.86-5.8l-7.26-5.64c-2.01 1.35-4.58 2.14-8.6 2.14-5.99 0-11.07-4.22-12.97-9.91l-7.46 6.19C7.05 43.17 14.9 48 24 48z" />
+                    </svg>
+                    <span>Continue with Google</span>
+                </button>
 
                 {/* Footer */}
                 <div className="lp-footer">
