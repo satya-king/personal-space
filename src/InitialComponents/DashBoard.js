@@ -9,30 +9,30 @@ const Dashboard = () => {
             image: "/funnyDevGif.gif",
             alt: "Coding fun",
             number: "01",
-            title: "Keep Coding",
+            title: "It Works. Don't Touch!",
             description:
-                "Every line of code takes you one step closer to mastery. Keep building, keep learning, and keep pushing boundaries.",
-            tag: "BUILD",
+                "Started with a simple feature, ended up rewriting the entire application. Called it optimization. Nobody questioned it. Nobody understood it either.",
+            tag: "FAKE IT",
         },
         {
             id: 2,
             image: "/funnyDevGif3.gif",
             alt: "Debugging",
             number: "02",
-            title: "Debugging",
+            title: "404: Brain Not Found",
             description:
-                "Debugging is like being the detective in a crime movie... where you are also the murderer.",
-            tag: "SOLVE",
+                "Found 99 bugs, fixed 98, created 67 new ones. Spent 6 hours debugging just to discover the problem was a missing semicolon. Absolute genius!",
+            tag: "SEND HELP",
         },
         {
             id: 3,
             image: "/funnyDevGif2.gif",
             alt: "Deployment",
             number: "03",
-            title: "Deploy & Chill",
+            title: "Deploy & Deny.",
             description:
-                "Nothing feels better than shipping your code and watching your creation come alive.",
-            tag: "DEPLOY",
+                "Works on localhost. Crashes in production. Blame DevOps, blame the server, blame Mercury retrograde. Just don't blame the developer.",
+            tag: "NOT MY FAULT",
         },
     ];
 
@@ -47,25 +47,26 @@ const Dashboard = () => {
                 <div className="hero-content">
                     <div className="hero-badge">
                         <span className="hero-badge-dot" />
-                        THE DEVELOPER SPACE
+                        WELCOME TO THE BUG FACTORY
                     </div>
 
                     <h1 className="hero-title">
                         Welcome to the
-                        <span> Development World.</span>
+                        <span> Circus of Development.</span>
                     </h1>
 
                     <p className="hero-subtitle">
-                        Where ideas become reality, bugs become lessons,
-                        and every deployment tells a story.
+                        Where requirements change every five minutes,
+                        deadlines were yesterday, and the developer is
+                        somehow responsible for everything.
                     </p>
 
                     <div className="hero-tagline">
                         <span>CODE</span>
                         <span className="tagline-separator">/</span>
-                        <span>DEBUG</span>
+                        <span>BREAK</span>
                         <span className="tagline-separator">/</span>
-                        <span>DEPLOY</span>
+                        <span>BLAME</span>
                         <span className="tagline-separator">/</span>
                         <span>REPEAT</span>
                     </div>
@@ -83,12 +84,12 @@ const Dashboard = () => {
 
                     <div className="hero-floating-label hero-label-top">
                         <span className="floating-label-icon">{"</>"}</span>
-                        <span>Creative Mindset</span>
+                        <span>Professionally Confused</span>
                     </div>
 
                     <div className="hero-floating-label hero-label-bottom">
                         <span className="status-indicator" />
-                        Always Building
+                        Pretending to Work
                     </div>
                 </div>
 
@@ -99,13 +100,13 @@ const Dashboard = () => {
             <section className="dashboard-section">
                 <div className="section-heading">
                     <div>
-                        <span className="section-eyebrow">THE DEVELOPER MINDSET</span>
-                        <h2>Build. Break. <span>Improve.</span></h2>
+                        <span className="section-eyebrow">THE SURVIVAL GUIDE</span>
+                        <h2>Code. Cry. <span>Repeat.</span></h2>
                     </div>
 
                     <p>
-                        Three things that make every developer's journey
-                        interesting.
+                        The three stages of every developer's career.
+                        Therapy is not included.
                     </p>
                 </div>
 
@@ -142,8 +143,8 @@ const Dashboard = () => {
             <section className="inspiration-section">
                 <div className="video-heading">
                     <div>
-                        <span className="section-eyebrow">A LITTLE INSPIRATION</span>
-                        <h2>Fuel Your <span>Creativity.</span></h2>
+                        <span className="section-eyebrow">MOTIVATION.exe</span>
+                        <h2>Dream Big. <span>Debug Bigger.</span></h2>
                     </div>
 
                     <div className="video-heading-icon">▶</div>
@@ -165,14 +166,18 @@ const Dashboard = () => {
                 </div>
 
                 <p className="video-caption">
-                    Great developers never stop learning. Keep exploring.
+                    Watch. Get inspired. Open your IDE. Stare at the screen.
+                    Close the IDE. Repeat tomorrow.
                 </p>
             </section>
 
             {/* Footer */}
             <footer className="dashboard-footer">
                 <span className="footer-brand">DEV<span>SPACE</span></span>
-                <p>Designed for curious minds and creative developers.</p>
+                <p>
+                    Built with caffeine, Stack Overflow, and absolutely
+                    zero work-life balance. © 2024
+                </p>
                 <span className="footer-code">{"</>"}</span>
             </footer>
         </main>

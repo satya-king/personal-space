@@ -38,20 +38,21 @@ const Layout = () => {
                     </div>
 
                     <div className="app-footer-brand-info">
-                        <strong>LEARNER</strong>
-                        <span>MANAGEMENT PORTAL</span>
+                        <strong>TRUST ME</strong>
+                        <span>Production is just a testing environment with consequences.</span>
                     </div>
                 </div>
 
                 <div className="app-footer-copyright">
-                    © {new Date().getFullYear()} Learner. All Rights Reserved.
+                    {/* © {new Date().getFullYear()} | Built with ☕, bugs & bad decisions. 😂 */}
+                    © 2024 | Built with ☕, bugs & bad decisions. 😂
                 </div>
 
                 <div className="app-footer-right">
 
                     <div className="app-footer-status">
                         <FaCircle size={7} />
-                        <span>System Operational</span>
+                        <span>Trust me, I'm a developer.</span>
                     </div>
 
                     <span className="app-footer-divider" />

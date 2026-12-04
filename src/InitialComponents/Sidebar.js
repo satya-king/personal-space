@@ -406,7 +406,7 @@ const Sidebar = () => {
                     onClick={() => navigate("/home")}
                     title="Learner Home"
                 >
-                    <span>L</span>
+                    <span>BF</span>
                 </div>
 
                 {!collapsed && (
@@ -414,9 +414,9 @@ const Sidebar = () => {
                         className="sb-brand-info"
                         onClick={() => navigate("/home")}
                     >
-                        <span className="sb-brand-name">Learner</span>
+                        <span className="sb-brand-name">Bug Factory</span>
                         <span className="sb-brand-caption">
-                            MANAGEMENT PORTAL
+                            Infinite Loop
                         </span>
                     </div>
                 )}
@@ -524,8 +524,8 @@ const Sidebar = () => {
                                             <button
                                                 key={item.id}
                                                 className={`sb-recent-item ${activeItem === item.id
-                                                        ? "active"
-                                                        : ""
+                                                    ? "active"
+                                                    : ""
                                                     }`}
                                                 onClick={() => openPage(item)}
                                             >
@@ -609,8 +609,8 @@ const Sidebar = () => {
                                             <span className="sb-item-actions">
                                                 <button
                                                     className={`sb-star ${parentFav
-                                                            ? "sb-star-on"
-                                                            : ""
+                                                        ? "sb-star-on"
+                                                        : ""
                                                         }`}
                                                     onClick={(e) =>
                                                         toggleFav(e, menuItem.id)
@@ -630,8 +630,8 @@ const Sidebar = () => {
                                                 {hasChildren && (
                                                     <FaChevronRight
                                                         className={`sb-chevron ${isOpen
-                                                                ? "sb-chevron-open"
-                                                                : ""
+                                                            ? "sb-chevron-open"
+                                                            : ""
                                                             }`}
                                                         size={10}
                                                     />
@@ -644,8 +644,8 @@ const Sidebar = () => {
                                 {!collapsed && hasChildren && (
                                     <ul
                                         className={`sb-submenu ${isOpen
-                                                ? "sb-submenu-open"
-                                                : ""
+                                            ? "sb-submenu-open"
+                                            : ""
                                             }`}
                                     >
                                         {menuItem.subItems.map((sub) => {
@@ -661,8 +661,8 @@ const Sidebar = () => {
                                                     <Link
                                                         to={sub.path || "#"}
                                                         className={`sb-sub-row ${isActive
-                                                                ? "sb-sub-active"
-                                                                : ""
+                                                            ? "sb-sub-active"
+                                                            : ""
                                                             }`}
                                                         onClick={(e) => {
                                                             if (
@@ -690,8 +690,8 @@ const Sidebar = () => {
 
                                                     <button
                                                         className={`sb-star sb-sub-star ${subFav
-                                                                ? "sb-star-on"
-                                                                : ""
+                                                            ? "sb-star-on"
+                                                            : ""
                                                             }`}
                                                         onClick={(e) =>
                                                             toggleFav(e, sub.id)
@@ -729,8 +729,8 @@ const Sidebar = () => {
                                                 key={sub.id}
                                                 to={sub.path || "#"}
                                                 className={`sb-tooltip-item ${activeItem === sub.id
-                                                        ? "active"
-                                                        : ""
+                                                    ? "active"
+                                                    : ""
                                                     }`}
                                                 onClick={(e) => {
                                                     if (

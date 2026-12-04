@@ -227,7 +227,7 @@ const StickyHeader = () => {
 
                     <div className="sh-brand-description">
                         <FaShieldAlt size={13} />
-                        <span>Secure Application</span>
+                        <span>Chaos.exe Running</span>
                     </div>
 
                 </div>
@@ -235,22 +235,28 @@ const StickyHeader = () => {
                 <div className="sh-header-actions">
 
                     {remaining !== null && (
-                        <div className={`sh-timer ${getTimerClass()}`}>
-                            <span className="sh-timer-icon">
-                                <FaClock size={14} />
-                            </span>
+                        <div
+                            className={`sh-timer ${getTimerClass()}`}
+                            role="timer"
+                            aria-label={`Session expires in ${formatCountdown(remaining)}`}
+                        >
+                            <div className="sh-timer-icon">
+                                <FaClock size={15} />
+                            </div>
 
                             <div className="sh-timer-info">
                                 <span className="sh-timer-label">
                                     SESSION EXPIRES IN
                                 </span>
 
-                                <strong>
-                                    {formatCountdown(remaining)}
+                                <strong className="sh-timer-countdown">
+                                    {remaining > 0
+                                        ? formatCountdown(remaining)
+                                        : "Expired"}
                                 </strong>
                             </div>
 
-                            {remaining <= 300 && remaining > 0 && (
+                            {remaining > 0 && remaining <= 300 && (
                                 <span className="sh-timer-pulse" />
                             )}
                         </div>
@@ -261,9 +267,8 @@ const StickyHeader = () => {
                     <div className="sh-profile-wrapper" ref={dropdownRef}>
 
                         <button
-                            className={`sh-profile ${
-                                dropdownVisible ? "sh-profile-active" : ""
-                            }`}
+                            className={`sh-profile ${dropdownVisible ? "sh-profile-active" : ""
+                                }`}
                             onClick={() =>
                                 setDropdownVisible((prev) => !prev)
                             }
@@ -286,9 +291,8 @@ const StickyHeader = () => {
                             </div>
 
                             <FaChevronDown
-                                className={`sh-profile-arrow ${
-                                    dropdownVisible ? "sh-arrow-open" : ""
-                                }`}
+                                className={`sh-profile-arrow ${dropdownVisible ? "sh-arrow-open" : ""
+                                    }`}
                                 size={11}
                             />
                         </button>
@@ -309,7 +313,7 @@ const StickyHeader = () => {
                                             className="sh-dropdown-role"
                                             style={
                                                 roleStyle &&
-                                                typeof roleStyle === "object"
+                                                    typeof roleStyle === "object"
                                                     ? roleStyle
                                                     : {}
                                             }
@@ -341,6 +345,9 @@ const StickyHeader = () => {
 
                 <div className="sh-navigation">
 
+                </div>
+
+                <div className="sh-header-context">
                     <button
                         className="sh-nav-button"
                         onClick={() => navigate(-1)}
@@ -351,7 +358,6 @@ const StickyHeader = () => {
                     </button>
 
                     <span className="sh-nav-divider" />
-
                     <button
                         className="sh-nav-button"
                         onClick={() => navigate("/home")}
@@ -360,12 +366,6 @@ const StickyHeader = () => {
                         <FaHome size={13} />
                         <span>Home</span>
                     </button>
-
-                </div>
-
-                <div className="sh-header-context">
-                    <span className="sh-context-line" />
-                    <span>LEARNER APPLICATION</span>
                 </div>
 
             </div>
